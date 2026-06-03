@@ -1,0 +1,26 @@
+{
+    "books": [
+        {
+            "id": "B001",
+            "title": "Cien Años de Soledad"
+        },
+        {
+            "id": "B002",
+            "title": "Don Quijote de la Mancha"
+        },
+        {
+            "id": "B003",
+            "title": "La Casa de los Espíritus"
+        },
+        {
+            "id": "B004",
+            "title": "Rayuela"
+        },
+        {
+            "id": "B005",
+            "title": "Pedro Páramo"
+        }
+    ],
+    "members": [],
+    "loans": []
+}
